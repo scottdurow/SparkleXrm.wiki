@@ -14,7 +14,7 @@ If you need any more reason to use SparkleXRM in your project see the list below
 
 ### How it works
 
-A basic SparkleXRM solution has a few components::
+A basic SparkleXRM solution has a few components:
 
 * HTML Web Resource
 * View
