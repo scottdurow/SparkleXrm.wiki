@@ -1,5 +1,4 @@
-# spkl
-**Simple, No fuss, Dynamics 365 Deployment Task Runner**
+# Simple, No fuss, Dynamics 365 Deployment Task Runner
 
 ## Why?
 I've used the Dynamics Developer Toolkit since it was first released by MCS for CRM4! I love the functionality it brings however the latest version is still in beta, it isn't supported on VS2017 and there isn't a date when it's likely to be either (yes, you can hack it to make it work but that's not the point J).
