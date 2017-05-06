@@ -27,7 +27,7 @@ Solution
 ```
 On both the Plugin and Workflows project, Run the following from the Nuget Console:
 ```
-Import-Package spkl
+Install-Package spkl
 ```
 This will add the spkl to the packages folder and the metadata CrmPluginConfigurationAttribute.cs that is used to mark up your classes so that spkl can deploy them. Some simple batch files are also included that you can use to get started.
 
