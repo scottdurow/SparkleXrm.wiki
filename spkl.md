@@ -147,3 +147,7 @@ Perhaps you want to have a single spkl.json rather than multiple ones per projec
 ```
 ## Multiple project deployments
 Since the spkl.json configuration files are searched from the current folder, you can deploy multiple plugins/webresources using a single spkl call from a root folder.
+
+## Video Tutorials
+
+[Deploying Plugins](https://www.youtube.com/watch?v=mqX_uY2Tfcc)
