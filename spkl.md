@@ -99,6 +99,30 @@ You can then deploy using:
 ```
 spkl webresources
 ```
+
+## Early Bound Types
+Wherever you can, it's best practice to use early bound types in your C# code. You can easily get spkl to generate these classes in a way that can be repeatedly run and refreshed when your schema changes.
+
+Your spkl.json would look like:
+```
+{
+  "earlyboundtypes": [
+    {
+      "entities": "account,contact,quote",
+      "actions": "dev1_simpleaction",
+      "generateOptionsetEnums": true,
+      "generateStateEnums": true,
+      "filename": "EarlyBoundTypes.cs",
+      "classNamespace": "TestPlugin",
+      "serviceContextName": "XrmSvc"
+    }
+  ]
+}
+```
+You would then refresh the classes file by calling
+```
+spkl earlybound
+```
 ## Profiles
 For Debug/Release builds you can define multiple profiles that can be triggered using the **/p:<profilename>** parameter.
 ```
