@@ -10,6 +10,13 @@ Rather than using an add-in Visual Studio project type, I've been attracted by t
 2. **Deploy Web Resources** – deploy webresources from file locations defined in the spkl.json configuration. You can use the 'get-webresources' task to create the spkl.json if you already have webresources deployed.
 Generate Early Bound Types – Uses the spkl.json to define the entities to generate each time the task is run to make the process repeatable.
 3. **Profile management** – An optional profile can be supplied to select a different set of configuration from spkl.json. E.g. debug and release build profiles.
+
+## Video Tutorials
+
+* [Deploying Plugins & Workflow Activities](https://youtu.be/mqX_uY2Tfcc)
+* [Deploying Webresources](https://youtu.be/RT0UtB4SpK8)
+* [Continuous Integration](https://youtu.be/kfTYf2Sm_Ew)
+
 ## How?
 Let's assume you have a project in the following structure:
 
@@ -172,6 +179,3 @@ Perhaps you want to have a single spkl.json rather than multiple ones per projec
 ## Multiple project deployments
 Since the spkl.json configuration files are searched from the current folder, you can deploy multiple plugins/webresources using a single spkl call from a root folder.
 
-## Video Tutorials
-
-[Deploying Plugins](https://www.youtube.com/watch?v=mqX_uY2Tfcc)
