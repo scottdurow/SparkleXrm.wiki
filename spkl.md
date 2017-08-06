@@ -106,6 +106,20 @@ You can then deploy using:
 ```
 spkl webresources
 ```
+### Custom base classes
+If you have plugin or workflow base classes different to the ones that spkl detects, you can change the regex that it uses by adding a spkl.json file similar to:
+
+```
+{
+  "plugins": [
+    {
+      "solution": "Test",
+      "assemblypath": "bin\\Debug",
+      "classRegex": "((public( sealed)? class (?'class'[\\w]*)[\\W]*?)((?'plugin':[\\W]*?((IPlugin)|(PluginBase)|(Plugin)))|(?'wf':[\\W]*?CodeActivity)))"
+    }
+  ]
+}
+```
 
 ## Early Bound Types
 Wherever you can, it's best practice to use early bound types in your C# code. You can easily get spkl to generate these classes in a way that can be repeatedly run and refreshed when your schema changes.
@@ -119,6 +133,7 @@ Your spkl.json would look like:
       "actions": "dev1_simpleaction",
       "generateOptionsetEnums": true,
       "generateStateEnums": true,
+      "generateGlobalOptionsets": true,
       "filename": "EarlyBoundTypes.cs",
       "classNamespace": "TestPlugin",
       "serviceContextName": "XrmSvc"
@@ -126,10 +141,22 @@ Your spkl.json would look like:
   ]
 }
 ```
+* entities - Comma seperate list of entity logical names. I've not provided support for -all- entities because this results in unnecessarily large plugins!
+* actions - Comma separated list of actions request/responses to generate - leave empty or omit for none
+* generateOptionsetEnums - Set to 'true' to generate Enums for optionsets
+* generateStateEnums - Set to 'true' to generate Enums for States and Statuses
+* generateGlobalOptionsets - Set to 'true' to generate Enums for Global optionsets
+* filename - The path (relative to this file) to output
+* classNamespace - The namespace to put the classes under
+* serviceContextName - The name of the Service context to create - leave blank or omit for none
+
 You would then refresh the classes file by calling
 ```
 spkl earlybound
 ```
+
+
+
 ## Profiles
 For Debug/Release builds you can define multiple profiles that can be triggered using the **/p:<profilename>** parameter.
 ```
