@@ -1,0 +1,1 @@
+spkl.fakes provides a simple way of mocking the Dynamics 365 Plugin/Workflow and Organization Service.
