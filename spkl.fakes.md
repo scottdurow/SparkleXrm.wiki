@@ -18,3 +18,4 @@ spkl.fakes is different to other unit test frameworks for Dynamics 365 in that i
 
 You provide the expected calls that your code will call and spkl.fakes will report if anything unexpected happens.
 
+See https://github.com/scottdurow/SparkleXrm/blob/master/spkl.fakes/Microsoft.Crm.Sdk.Fakes.Tests/FakeOrganizationServiceTests.cs for examples of creating a IOrganizationService emulator.
