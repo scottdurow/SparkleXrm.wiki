@@ -1,5 +1,5 @@
 # Simple, No fuss, Dynamics 365 Deployment Task Runner
-
+![Build Status](https://develop1.visualstudio.com/_apis/public/build/definitions/c9a24c0a-e9cd-4d56-8a11-95d1ad2a9e30/3/badge)
 ## Why?
 I've used the Dynamics Developer Toolkit since it was first released by MCS for CRM4! I love the functionality it brings however the latest version is still in beta, it isn't supported on VS2017 and there isn't a date when it's likely to be either (yes, you can hack it to make it work but that's not the point J).
 
