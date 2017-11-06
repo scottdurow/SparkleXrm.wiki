@@ -106,6 +106,14 @@ You can then deploy using:
 ```
 spkl webresources
 ```
+
+If you have webresources already deployed but not inside your local project, you can download them and add to the spkl.json by using:
+```
+spkl download-webresources [/o]
+```
+Where the optional /o parameter controls if any existing files should be overwritten.
+The solution packager map section is used to define where the webresources are located. 
+
 ### Custom base classes
 If you have plugin or workflow base classes different to the ones that spkl detects, you can change the regex that it uses by adding a spkl.json file similar to:
 
