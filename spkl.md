@@ -54,6 +54,21 @@ This will prompt you for a Dynamics Connection, and then search for any deployed
     Description ="Description",
     UnSecureConfiguration = "Some config")]
 ```
+You can also register plugins on custom actions - e.g.:
+```
+[CrmPluginRegistration(
+        "dev1_TestAction",
+        "account",
+        StageEnum.PreOperation,
+        ExecutionModeEnum.Synchronous,
+        null,
+        "dev1_TestAction",
+        1000,
+        IsolationModeEnum.Sandbox
+        )]
+public class TestActionPlugin : IPlugin
+```
+
 A spkl.json file will be created in the project directly similar to:
 ```
 {
@@ -65,6 +80,8 @@ A spkl.json file will be created in the project directly similar to:
   ]
 }
 ```
+
+
 If you now build your plugins, you can then run the following to deploy
 ```
 spkl plugins
