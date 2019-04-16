@@ -1,7 +1,8 @@
 # Simple, No fuss, Dynamics 365 Deployment Task Runner
 ![Build Status](https://develop1.visualstudio.com/_apis/public/build/definitions/c9a24c0a-e9cd-4d56-8a11-95d1ad2a9e30/3/badge)
 
-* Latest Release - https://github.com/scottdurow/SparkleXrm/releases/tag/spkl-v1.0.226 
+* Latest Stable Release - https://github.com/scottdurow/SparkleXrm/releases/tag/spkl-v1.0.226 
+* Latest Beta Release - https://www.nuget.org/packages/spkl/1.0.234-beta
 * NuGet: https://www.nuget.org/packages/spkl/1.0.226
 
 ## Why?
