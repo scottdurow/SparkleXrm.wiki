@@ -134,7 +134,44 @@ If you have webresources already deployed but not inside your local project, you
 spkl download-webresources [/o]
 ```
 Where the optional /o parameter controls if any existing files should be overwritten.
+
+### Mapping the solution pack to build artefacts
 The solution packager map section is used to define where the webresources are located. 
+
+E.g.
+
+```
+"solutions": [
+    {
+      "profile": "2016_3",
+      /*
+      The unique name of the solution to extract, unpack, pack and import
+      */
+      "solution_uniquename": "Packager",
+      /*
+      The relative folder path to store the extracted solution metadata xml files
+      */
+      "packagepath": "2016_3",
+      "solutionpath": "RibbonWorkbench2016_{0}_{1}_{2}_{3}_managed.zip",
+      "packagetype": "managed",
+      /*
+      Map code artefacts to the solution package folder
+      */
+      "map": [
+        {
+          "map": "file",
+          "from": "PluginAssemblies\\**\\RWB2016Plugins.dll",
+          "to": "..\\..\\Plugins\\bin\\Release\\RWB2016.Plugins.dll"
+        },
+        {
+          "map": "path",
+          "from": "WebResources\\**\\*.*",
+          "to": "..\\WebResources\\**"
+        }
+      ]
+    }
+  ]
+```
 
 ### Custom base classes
 If you have plugin or workflow base classes different to the ones that spkl detects, you can change the regex that it uses by adding a spkl.json file similar to:
