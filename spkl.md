@@ -312,6 +312,9 @@ Perhaps you want to have a single spkl.json rather than multiple ones per projec
 Since the spkl.json configuration files are searched from the current folder, you can deploy multiple plugins/webresources using a single spkl call from a root folder.
 
 ## Stored Connections
-Spkl stores the onnections that you use for easy use next time. You can find these at the following location
+Spkl stores the connections that you use for easy use next time. You can find these at the following location
+
+```C:\Users\<Your User>\AppData\Roaming\spkl\connections.json``` 
+For legacy connections, they are stored at:
 
 ```C:\Users\<Your User>\AppData\Roaming\CrmServer\Credentials.xml```
