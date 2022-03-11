@@ -311,6 +311,21 @@ Perhaps you want to have a single spkl.json rather than multiple ones per projec
 ## Multiple project deployments
 Since the spkl.json configuration files are searched from the current folder, you can deploy multiple plugins/webresources using a single spkl call from a root folder.
 
+## Passing a connectionstring with client secret to spkl
+You can pass a connection string to the batch files, or to spkl.exe directly using the following syntax:
+
+```
+unpack "AuthType=ClientSecret;url=https://<YourOrg>.crm4.dynamics.com;ClientId=<AppID>;ClientSecret=<ClientSecret>"
+```
+
+or if you were calling spkl.exe directly you could use the following:
+
+```
+spkl.exe whoami path\to\project "AuthType=ClientSecret;url=https://<YourOrg>.crm4.dynamics.com;ClientId=<AppID>;ClientSecret=<ClientSecret>"
+```
+
+`whoami` will simply test the connection string, but you could equally pass `unpack`/`plugins`/`workflows` as the task name.
+
 ## Stored Connections
 Spkl stores the connections that you use for easy use next time. You can find these at the following location
 
